@@ -1,6 +1,6 @@
 # ARCHITECTURE: Ryzentosh-POST
 
-Refreshed by repo-scout for the Project Architect. Empty until code exists.
+Maintained by the Project Architect; the Developer updates it in the PR that changes the layout. Empty until code exists.
 
 ## Components
 
