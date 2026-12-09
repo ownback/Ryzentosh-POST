@@ -1,6 +1,6 @@
 # ARCHITECTURE: Ryzentosh-POST
 
-Maintained by repo-cartographer. Empty until code exists.
+Maintained by the Project Architect; the Developer updates it in the PR that changes the layout. Empty until code exists.
 
 ## Components
 
